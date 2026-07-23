@@ -1,0 +1,95 @@
+/* Toute la page */
+body{
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+    margin:40px;
+}
+
+/* Le titre */
+h1{
+    text-align:center;
+}
+
+/* Champ de recherche */
+input{
+    width:100%;
+    padding:12px;
+    font-size:16px;
+    margin-bottom:15px;
+}
+
+/* Tous les boutons */
+button{
+
+    padding:10px 18px;
+
+    margin-right:10px;
+
+    cursor:pointer;
+
+    border:none;
+
+    border-radius:6px;
+
+}
+
+.carte{
+
+    background:white;
+
+    border-radius:10px;
+
+    padding:20px;
+
+    margin-top:20px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+    width:300px;
+    
+
+
+}
+*
+.carte h3{
+
+    margin-top:0;
+
+    color:#1d4ed8;
+
+}
+
+.carte p{
+
+    margin:8px 0;
+
+}
+
+.carte:hover{
+
+    transform:translateY(-5px);
+
+    transition:.3s;
+
+}
+
+#liste-utilisateurs{
+
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+
+}
+
+@media (max-width: 768px){
+    .carte{
+        width: 100%;
+    }
+
+    button{
+        width: 100%;
+        margin-bottom: 10px;
+
+    }
+
+}
